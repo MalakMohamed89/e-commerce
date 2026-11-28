@@ -3,7 +3,7 @@ import { NextRequest, NextResponse } from "next/server"
 
 export async function proxy(request:NextRequest){
 
-const protectedRoutes=["/cart","/wishlist","/account"]
+const protectedRoutes=["/cart","/wishlist","/account","/allorders","/checkout"]
 const authRoutes=["/signIn","/signUp"]
 
 // 1-gat path name
@@ -36,4 +36,4 @@ return NextResponse.next()
 
 }
 
-export const config = { matcher: ["/cart/:path*","/wishlist/:path*","/profile/:path*","/signIn","/signUp"] }
+export const config = { matcher: ["/cart/:path*","/wishlist/:path*","/account/:path*", "/allorders:path*","/checkout:path*","/signIn","/signUp"] }
