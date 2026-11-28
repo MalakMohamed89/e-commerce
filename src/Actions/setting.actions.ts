@@ -71,7 +71,7 @@ export async function updateDataForLoggedUser(values: updateDataType) {
     if (!res.ok) {
       return {
         ok: false,
-        message: data.message,
+        message: data.errors.msg,
       };
     }
 
